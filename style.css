@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #cfe3f1;
+  color: #222;
+}
+
+.container {
+  max-width: 500px;
+  margin: 30px auto;
+  background-color: white;
+  padding: 25px;
+  border: 1px solid #999;
+  border-radius: 8px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+}
+
+.subtitle {
+  color: #666;
+  margin-top: 5px;
+  margin-bottom: 25px;
+}
+
+.search-area {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+#message {
+  color: #b33;
+  min-height: 20px;
+}
+
+/* result box is hidden until we get the data */
+#result {
+  display: none;
+  text-align: left;
+}
+
+#placeName {
+  margin-bottom: 5px;
+}
+
+#description {
+  margin: 0;
+  color: #555;
+}
+
+#temp {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.details {
+  background-color: #eef4f8;
+  padding: 10px 15px;
+  border-radius: 6px;
+}
+
+.details p {
+  margin: 5px 0;
+}
+
+h3 {
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+.day {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.day:last-child {
+  border-bottom: none;
+}
