@@ -1,20 +1,16 @@
-// get the things from the html page
 var searchInput = document.getElementById("searchInput");
 var searchBtn = document.getElementById("searchBtn");
 var message = document.getElementById("message");
 var result = document.getElementById("result");
 
-// click the button to search
 searchBtn.addEventListener("click", getWeather);
 
-// press Enter to search
 searchInput.addEventListener("keypress", function (event) {
   if (event.key == "Enter") {
     getWeather();
   }
 });
 
-// this changes the weather code number into words
 function getWeatherText(code) {
   if (code == 0) {
     return "Clear sky";
@@ -46,10 +42,6 @@ function getWeatherText(code) {
 async function getWeather() {
   var city = searchInput.value.trim();
 
-
-
-  
-  // check if the user typed something
   if (city == "") {
     message.innerText = "Please type a city or country name.";
     return;
@@ -59,7 +51,6 @@ async function getWeather() {
   result.style.display = "none";
 
   try {
-    // step 1: find the latitude and longitude of the place
     var geoUrl =
       "https://geocoding-api.open-meteo.com/v1/search?name=" +
       encodeURIComponent(city) +
@@ -75,14 +66,6 @@ async function getWeather() {
 
     var place = geoData.results[0];
 
-
-
-
-
-
-
-
-    // step 2: get the weather using latitude and longitude
     var weatherUrl =
       "https://api.open-meteo.com/v1/forecast?latitude=" +
       place.latitude +
@@ -92,26 +75,12 @@ async function getWeather() {
       "&daily=weather_code,temperature_2m_max,temperature_2m_min" +
       "&timezone=auto";
 
-
-
-
-
-
-
-
-
-
-
     var weatherResponse = await fetch(weatherUrl);
     var weatherData = await weatherResponse.json();
 
     var now = weatherData.current;
     var daily = weatherData.daily;
 
-
-
-
-    // step 3: show the data on the page
     document.getElementById("placeName").innerText =
       place.name + ", " + place.country;
     document.getElementById("description").innerText = getWeatherText(
@@ -123,7 +92,6 @@ async function getWeather() {
       now.relative_humidity_2m + "%";
     document.getElementById("wind").innerText = now.wind_speed_10m + " km/h";
 
-    // next 5 days (index 0 is today, so we start from 1)
     var dayNames = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
     var forecastHtml = "";
 
