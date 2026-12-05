@@ -46,6 +46,9 @@ function getWeatherText(code) {
 async function getWeather() {
   var city = searchInput.value.trim();
 
+
+
+  
   // check if the user typed something
   if (city == "") {
     message.innerText = "Please type a city or country name.";
@@ -72,6 +75,13 @@ async function getWeather() {
 
     var place = geoData.results[0];
 
+
+
+
+
+
+
+
     // step 2: get the weather using latitude and longitude
     var weatherUrl =
       "https://api.open-meteo.com/v1/forecast?latitude=" +
@@ -82,11 +92,24 @@ async function getWeather() {
       "&daily=weather_code,temperature_2m_max,temperature_2m_min" +
       "&timezone=auto";
 
+
+
+
+
+
+
+
+
+
+
     var weatherResponse = await fetch(weatherUrl);
     var weatherData = await weatherResponse.json();
 
     var now = weatherData.current;
     var daily = weatherData.daily;
+
+
+
 
     // step 3: show the data on the page
     document.getElementById("placeName").innerText =
