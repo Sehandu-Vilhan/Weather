@@ -117,3 +117,16 @@ async function getWeather() {
     message.innerText = "Something went wrong. Check your internet.";
   }
 }
+
+
+
+
+
+
+
+
+
+ddedededededede
+ddededededededee
+debuggered
+ed
