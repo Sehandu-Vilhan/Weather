@@ -166,4 +166,8 @@ async function getWeather() {
 
 
 
-fet
+fetd
+d
+encodeURI1d
+1
+d
