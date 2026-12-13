@@ -168,6 +168,4 @@ async function getWeather() {
 
 fetd
 d
-encodeURI1d
-1
-d
+encodeUR
