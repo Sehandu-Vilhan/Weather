@@ -166,4 +166,4 @@ async function getWeather() {
 
 
 
-fetchf
+fet
