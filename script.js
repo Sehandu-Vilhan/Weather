@@ -120,7 +120,11 @@ async function getWeather() {
 
 
 
-
+r
+g
+RangeErrorgr
+WebGLProgramr
+gr
 
 
 
