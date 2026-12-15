@@ -134,9 +134,6 @@ async function getWeather() {
 
 
 
-ReferenceErrorr
-frameElement
-fr
 
 
 
