@@ -130,12 +130,6 @@ async function getWeather() {
 
 
 
-onser
-geoResponsegr
-geoRespon
-
-
-
 
 
 
