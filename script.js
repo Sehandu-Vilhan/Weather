@@ -126,10 +126,6 @@ async function getWeather() {
 
 
 
-e
-
-efe
-
 
 
 
