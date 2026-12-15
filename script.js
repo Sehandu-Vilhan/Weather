@@ -131,11 +131,6 @@ async function getWeather() {
 
 
 gtgtg
-gtgtggt
-getWeathertg
-t
-
-
 
 
 
